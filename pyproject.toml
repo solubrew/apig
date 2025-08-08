@@ -56,7 +56,7 @@ exclude = [
 ]
 [tool.setuptools.package-data]
 # keys are package names; globs are relative to the package dirs
-nchantdoffice = [
+apig = [
   "**/*.yaml",
 ]
 [tool.black]
