@@ -96,8 +96,3 @@ addopts = [
     "--doctest-modules",
     "--doctest-glob=*.md",
     "--tb=short"]
-markers = [
-    "order1: ",
-    "order2: ",
-]
-python_files = '*TEST.py'
