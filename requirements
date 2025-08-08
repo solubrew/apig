@@ -1,0 +1,15 @@
+pyyaml
+pandas
+pyyaml-include
+dnspython
+websockets
+certifi
+pyodbc
+mysql-connector-python
+sqlalchemy
+simplejson
+requests
+diskcache
+bs4
+html5lib
+pytest-order
