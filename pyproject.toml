@@ -32,11 +32,31 @@ dependencies = [
     'futures; python_version < "3"',
     'six; platform_system == "Linux" and python_version > "3.3"',
     'pypiwin32; platform_system == "Windows"',
-    'wheel<=0.29.0; python_version < "2.7"']
+    'wheel<=0.29.0; python_version < "2.7"',
+    'pyyaml',
+    'pandas',
+    'pyyaml-include',
+    'dnspython',
+    'websockets',
+    'certifi',
+    'pyodbc',
+    'mysql-connector-python',
+    'sqlalchemy',
+    'simplejson',
+    'requests',
+    'diskcache',
+    'bs4',
+    'html5lib',
+    'pytest-order'
+]
 
 [project.urls]
 Homepage = "https://www.solutionsbrewer.com/"
 Changelog = "CHANGELOG.rst"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 include-package-data = true
