@@ -54,10 +54,6 @@ dependencies = [
 Homepage = "https://www.solutionsbrewer.com/"
 Changelog = "CHANGELOG.rst"
 
-[build-system]
-requires = ["setuptools>=61.0"]
-build-backend = "setuptools.build_meta"
-
 [tool.setuptools]
 include-package-data = true
 
