@@ -2,6 +2,7 @@ agent: orin
 analysis:
   counts:
     class_counts:
+      apig/__init__.py: 0
       apig/apig.py: 1
       apig/apig_enhanced.py: 3
       apig/pigspawn.py: 1
@@ -13,27 +14,31 @@ analysis:
       tests/conftest.py: 0
       tests/test_cli.py: 0
       zz-tomb_/claycast.py: 1
-    directories: 11
+    directories: 14
     file_sizes:
+      apig/__init__.py: 15
       apig/apig.py: 15601
       apig/apig_enhanced.py: 23507
       apig/pigspawn.py: 1823
-      cli.py: 1879
-      cmds/runBlockchainAPI.py: 999
-      cmds/runMarketAPI.py: 2008
+      cli.py: 2121
+      cmds/runBlockchainAPI.py: 1259
+      cmds/runMarketAPI.py: 1996
       test/apig/apigTEST.py: 4967
       tests/__init__.py: 16
       tests/conftest.py: 385
       tests/test_cli.py: 1052
       zz-tomb_/claycast.py: 14639
     files_by_type:
+      (no extension): 6
+      .TAG: 1
       .iml: 1
       .md: 5
-      .py: 11
+      .py: 12
       .toml: 1
       .xml: 5
       .yaml: 6
     function_counts:
+      apig/__init__.py: 0
       apig/apig.py: 0
       apig/apig_enhanced.py: 0
       apig/pigspawn.py: 0
@@ -46,24 +51,26 @@ analysis:
       tests/test_cli.py: 5
       zz-tomb_/claycast.py: 0
     import_counts:
+      apig/__init__.py: 0
       apig/apig.py: 10
       apig/apig_enhanced.py: 13
       apig/pigspawn.py: 6
-      cli.py: 3
-      cmds/runBlockchainAPI.py: 5
-      cmds/runMarketAPI.py: 7
+      cli.py: 4
+      cmds/runBlockchainAPI.py: 6
+      cmds/runMarketAPI.py: 6
       test/apig/apigTEST.py: 10
       tests/__init__.py: 0
       tests/conftest.py: 1
       tests/test_cli.py: 3
       zz-tomb_/claycast.py: 10
     word_counts:
+      apig/__init__.py: 3
       apig/apig.py: 1427
       apig/apig_enhanced.py: 2023
       apig/pigspawn.py: 118
-      cli.py: 166
-      cmds/runBlockchainAPI.py: 90
-      cmds/runMarketAPI.py: 176
+      cli.py: 198
+      cmds/runBlockchainAPI.py: 113
+      cmds/runMarketAPI.py: 178
       test/apig/apigTEST.py: 446
       tests/__init__.py: 3
       tests/conftest.py: 33
@@ -108,14 +115,11 @@ dimensions:
     status: pass
   code_quality_pylint:
     details:
-      issues:
-      - fix: Fix pylint errors
-        rule: 'Pylint errors: 21'
-        severity: critical
-      score: 0
-      status: fail
-    score: 0
-    status: fail
+      issues: []
+      score: 100
+      status: pass
+    score: 100
+    status: pass
   configuration:
     details:
       config_file: config.yaml
@@ -125,7 +129,7 @@ dimensions:
     status: pass
   dependency_strategy:
     details:
-      external_imports: 42
+      external_imports: 43
       info: 'Hint: 66 GitVein projects available but not used: PyQt5Pandas, asolutionfor,
         axn, basicbot, bisync...'
       internal_import_details:
@@ -142,11 +146,11 @@ dimensions:
         module: condor
         project: condor
       - file: cmds/runMarketAPI.py
-        module: apig.apig
-        project: apig
+        module: condor
+        project: condor
       - file: cmds/runBlockchainAPI.py
-        module: apig.apig
-        project: apig
+        module: condor
+        project: condor
       - file: zz-tomb_/claycast.py
         module: condor
         project: condor
@@ -154,10 +158,10 @@ dimensions:
       internal_projects_used:
       - condor
       - apig
-      leverage_score: 14.29
+      leverage_score: 14.0
       score: 100
       status: pass
-      total_imports: 49
+      total_imports: 50
     score: 100
     status: pass
   documentation:
@@ -233,7 +237,7 @@ dimensions:
         - ImageIO (BSD-2-Clause)
         - Jinja2 (BSD License)
         - Jinja2 (BSD License)
-        rule: 'Non-MIT licenses: 303/573'
+        rule: 'Non-MIT licenses: 303/574'
         severity: high
       - fix: Verify license manually or remove dependency
         packages:
@@ -242,9 +246,9 @@ dimensions:
         - command-not-found
         - cupshelpers
         - distro-info
-        rule: 'Unknown licenses: 15/573'
+        rule: 'Unknown licenses: 15/574'
         severity: high
-      mit_percentage: 44.5
+      mit_percentage: 44.6
       score: 25
       status: partial
       tools_available:
@@ -258,23 +262,21 @@ dimensions:
     status: partial
   licenses:
     details:
-      issues:
-      - Missing LICENSE file
-      score: 75
-      status: partial
-    score: 75
-    status: partial
+      issues: []
+      score: 100
+      status: pass
+    score: 100
+    status: pass
   logging:
     details:
-      print_files:
-      - cmds/runMarketAPI.py
-      print_statements: 1
-      score: 75
-      status: partial
+      print_files: []
+      print_statements: 0
+      score: 100
+      status: pass
       uses_logging: true
       uses_logma: false
-    score: 75
-    status: partial
+    score: 100
+    status: pass
   module_cli_coverage:
     details:
       covered_modules: 0
@@ -322,13 +324,13 @@ dimensions:
     status: partial
   structure:
     details:
-      missing_dirs:
-      - docs
+      missing_dirs: []
       missing_files: []
       present_dirs:
       - test
       - apig
       - cmds
+      - docs
       - tests
       - zz-tomb_
       present_files:
@@ -339,11 +341,13 @@ dimensions:
       - CONTRIBUTING.md
       - config.yaml
       - README.md
+      - pylintrc
       - CHANGES.md
+      - LICENSE
       - PROJECT_TRACKER.yaml
-      score: 85
+      score: 100
       status: pass
-    score: 85
+    score: 100
     status: pass
   testing:
     details:
@@ -363,11 +367,11 @@ dimensions:
     status: pass
   type_annotations:
     details:
-      annotated_functions: 19
-      annotation_percentage: 23.5
+      annotated_functions: 21
+      annotation_percentage: 25.9
       issues:
       - fix: Add type hints to function signatures and return types
-        rule: 'Type annotation coverage: 23.5%'
+        rule: 'Type annotation coverage: 25.9%'
         severity: medium
       score: 40
       status: partial
@@ -381,10 +385,10 @@ dimensions:
       status: pass
     score: 100
     status: pass
-overall_score: 77.05
+overall_score: 81.82
 project: apig
 summary:
-  failing: 3
+  failing: 2
   gitvein_projects_available: 68
-  passing: 17
+  passing: 20
   total_dimensions: 26
