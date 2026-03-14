@@ -6,6 +6,7 @@ analysis:
       apig/__main__.py: 0
       apig/apig.py: 1
       apig/apig_enhanced.py: 3
+      apig/cli.py: 0
       apig/pigspawn.py: 1
       cli.py: 0
       cmds/runBlockchainAPI.py: 0
@@ -17,10 +18,11 @@ analysis:
       zz-tomb_/claycast.py: 1
     directories: 14
     file_sizes:
-      apig/__init__.py: 15
+      apig/__init__.py: 271
       apig/__main__.py: 149
       apig/apig.py: 15601
       apig/apig_enhanced.py: 23507
+      apig/cli.py: 2121
       apig/pigspawn.py: 1823
       cli.py: 2121
       cmds/runBlockchainAPI.py: 1259
@@ -35,7 +37,7 @@ analysis:
       .TAG: 1
       .iml: 1
       .md: 5
-      .py: 13
+      .py: 14
       .toml: 1
       .xml: 5
       .yaml: 6
@@ -44,6 +46,7 @@ analysis:
       apig/__main__.py: 0
       apig/apig.py: 0
       apig/apig_enhanced.py: 0
+      apig/cli.py: 4
       apig/pigspawn.py: 0
       cli.py: 4
       cmds/runBlockchainAPI.py: 1
@@ -54,10 +57,11 @@ analysis:
       tests/test_cli.py: 5
       zz-tomb_/claycast.py: 0
     import_counts:
-      apig/__init__.py: 0
+      apig/__init__.py: 4
       apig/__main__.py: 1
       apig/apig.py: 10
       apig/apig_enhanced.py: 13
+      apig/cli.py: 4
       apig/pigspawn.py: 6
       cli.py: 4
       cmds/runBlockchainAPI.py: 6
@@ -68,10 +72,11 @@ analysis:
       tests/test_cli.py: 3
       zz-tomb_/claycast.py: 10
     word_counts:
-      apig/__init__.py: 3
+      apig/__init__.py: 37
       apig/__main__.py: 22
       apig/apig.py: 1427
       apig/apig_enhanced.py: 2023
+      apig/cli.py: 198
       apig/pigspawn.py: 118
       cli.py: 198
       cmds/runBlockchainAPI.py: 113
@@ -134,7 +139,7 @@ dimensions:
     status: pass
   dependency_strategy:
     details:
-      external_imports: 43
+      external_imports: 44
       info: 'Hint: 66 GitVein projects available but not used: PyQt5Pandas, asolutionfor,
         axn, basicbot, bisync...'
       internal_import_details:
@@ -153,6 +158,9 @@ dimensions:
       - file: apig/__main__.py
         module: apig.cli
         project: apig
+      - file: apig/__init__.py
+        module: apig.apig
+        project: apig
       - file: cmds/runMarketAPI.py
         module: condor
         project: condor
@@ -162,14 +170,14 @@ dimensions:
       - file: zz-tomb_/claycast.py
         module: condor
         project: condor
-      internal_imports: 8
+      internal_imports: 9
       internal_projects_used:
       - apig
       - condor
-      leverage_score: 15.69
+      leverage_score: 16.98
       score: 100
       status: pass
-      total_imports: 51
+      total_imports: 53
     score: 100
     status: pass
   documentation:
@@ -196,7 +204,7 @@ dimensions:
       bare_excepts: 0
       generic_excepts: 0
       issues: []
-      proper_try_except: 21
+      proper_try_except: 23
       score: 100
       status: pass
     score: 100
@@ -287,12 +295,12 @@ dimensions:
     status: pass
   module_cli_coverage:
     details:
-      covered_modules: 0
-      score: 0
+      covered_modules: 1
+      score: 25
       status: fail
-      total_modules: 3
+      total_modules: 4
       uncovered_modules: 3
-    score: 0
+    score: 25
     status: fail
   readme_quality:
     details:
@@ -376,14 +384,14 @@ dimensions:
   type_annotations:
     details:
       annotated_functions: 21
-      annotation_percentage: 25.9
+      annotation_percentage: 24.7
       issues:
       - fix: Add type hints to function signatures and return types
-        rule: 'Type annotation coverage: 25.9%'
+        rule: 'Type annotation coverage: 24.7%'
         severity: medium
       score: 40
       status: partial
-      total_functions: 81
+      total_functions: 85
     score: 40
     status: partial
   type_check_pyright:
@@ -393,7 +401,7 @@ dimensions:
       status: pass
     score: 100
     status: pass
-overall_score: 81.82
+overall_score: 82.95
 project: apig
 summary:
   failing: 2

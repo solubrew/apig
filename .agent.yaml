@@ -1,14 +1,14 @@
-# Agent Awareness Configuration
-name: apig
-description: API Gateway for blockchain and market data
-version: 0.0.1
-capabilities:
-  - Blockchain API interactions
-  - Market data API access
-  - CLI interface
-dependencies:
-  - condor
-commands:
-  - blockchain
-  - market
-  - status
+agent:
+  name: apig
+  description: API Gateway for blockchain and market data
+  version: 0.0.1
+  capabilities:
+    - Blockchain API interactions
+    - Market data API access
+    - CLI interface
+  dependencies:
+    - condor
+  commands:
+    - blockchain
+    - market
+    - status

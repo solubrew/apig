@@ -2,7 +2,6 @@
 """CLI for apig - API Gateway for blockchain and market data."""
 import logging
 import sys
-from typing import Optional
 
 import click
 

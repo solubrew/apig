@@ -44,8 +44,6 @@ def runner(args: Optional[List[str]] = None) -> None:
     provider = args[1]
 
     if provider == 'coingecko':
-        spage = 1
-        npages = 0
         config = condor.instruct(pxcfg).select('coingecko')
         apig_obj = APIg('Coingecko', config)
         logma.info("APIg %s", apig_obj)

@@ -19,7 +19,6 @@ from sys import argv
 from typing import List, Optional
 
 # ===============================================================================||
-from condor import condor
 from ogma.logma import Logma
 
 from apig.apig import APIg
