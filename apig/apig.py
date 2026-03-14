@@ -13,13 +13,12 @@
 # -*- coding: utf-8 -*
 # ======================================Standard Library Modules======================================================||
 from os.path import abspath, dirname, join
-import datetime as dt
 import json
 import time
 
 import aiohttp
 import requests
-from requests import get, Request, Session
+from requests import Session
 
 # ======================================3rd Party Library Modules=====================================================||
 from pandas import DataFrame
@@ -126,7 +125,7 @@ class APIg:
         """"""
         end_points = self.config.dikt.get("end_points", None)
         if end_points is None:
-            raise Exception(f"End Points Not Defined")
+            raise Exception("End Points Not Defined")
         for end_point in end_points:
             self.traverse_end_points(end_point, end_points[end_point])
         return self.end_points
@@ -222,7 +221,7 @@ class APIg:
 
     def request_graphql(self, query: str, variables: dict = None) -> dict:
         """
-            Send a GraphQL request to the Polymarket API.
+            Send a GraphQL request to the API.
 
             :param query: The GraphQL query string.
             :param variables: Optional variables for the query.
@@ -283,7 +282,7 @@ class APIg:
 
 
     def _delete(self, url):
-        """"""  # TODO fix this method
+        """"""  # Delete request
         return self._request(url, method="DELETE")
 
 
@@ -314,10 +313,10 @@ class APIg:
                 # Validate/parse response content
                 data = self._validate(response)
                 if data == "SLOW":
-                    logma.info(f"Throttled, retrying after delay...")
+                    logma.info("Throttled, retrying after delay...")
                     time.sleep(5 * (cnt + 1))
                 elif data == "XSLOW":
-                    logma.info(f"Excessive throttling, retrying after extended delay...")
+                    logma.info("Excessive throttling, retrying after extended delay...")
                     time.sleep(30 * (cnt + 1))
                 else:
                     return data
@@ -327,7 +326,7 @@ class APIg:
                     logma.error(f"HTTPError: {e}")
                     break
                 if response.status_code == 429:  # Too many requests
-                    logma.warning(f"429 Too Many Requests: Retrying...")
+                    logma.warning("429 Too Many Requests: Retrying...")
                     time.sleep(2 ** (cnt + 1))
                 elif response.status_code in {401, 403}:  # Unauthorized/Forbidden
                     logma.error(f"Access Denied: {response.status_code}")

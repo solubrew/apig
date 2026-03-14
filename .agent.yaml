@@ -1,0 +1,19 @@
+# Agent Configuration
+
+name: apig
+description: Generic API Gateway framework for external service integration - vendor-neutral API client with configurable endpoints, headers, and request handling
+capabilities:
+  - Generic API request handling (GET, POST, DELETE)
+  - Configurable endpoint building
+  - GraphQL support
+  - Pagination handling
+  - DataFrame output
+  - CLI interface
+
+workspace:
+  type: library
+  auto_sync: true
+
+preferences:
+  default_timeout: 30
+  default_retry_count: 10

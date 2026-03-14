@@ -259,7 +259,7 @@ class GreyClay(object):
 
 
     def _delete(self, url):
-        """"""  # TODO fix this method
+        """"""  # Delete request
         return self._request(url, method="DELETE")
 
 

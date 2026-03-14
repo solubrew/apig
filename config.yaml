@@ -1,0 +1,19 @@
+# Apig Configuration
+
+project:
+  name: apig
+  version: 0.1.0
+  stage: development
+
+api:
+  base_endpoint: https://api.example.com
+  timeout: 30
+
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+features:
+  enhanced_mode: true
+  pigspawn_enabled: true
+  async_support: true

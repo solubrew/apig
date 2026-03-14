@@ -14,7 +14,6 @@
 # -*- coding: utf-8 -*-
 # =======================================================================||
 from os.path import abspath, dirname, join
-from sys import argv
 import unittest
 import pytest
 
