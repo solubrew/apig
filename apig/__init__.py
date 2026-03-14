@@ -1,5 +1,5 @@
 # APIG Package
-"""APIG - API Gateway for blockchain and market data."""
+"""APIG - Generic API Gateway framework for external service integration."""
 
 from apig.apig import APIg
 from apig.apig_enhanced import APIgEnhanced

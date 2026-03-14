@@ -36,7 +36,17 @@ Check API Gateway status.
 python -m apig status
 ```
 
-## Examples
+## Arguments
+
+### Global Arguments
+
+| Argument | Type | Required | Description |
+|----------|------|----------|-------------|
+| `--verbose`, `-v` | flag | No | Enable verbose output |
+
+### Command Arguments
+
+Each command may have additional arguments. See individual command sections below.
 
 ```bash
 # Check status
