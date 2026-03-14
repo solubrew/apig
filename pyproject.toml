@@ -51,10 +51,10 @@ dependencies = [
 ]
 
 [project.scripts]
-apig = "cli:cli"
-apig-blockchain = "cli:blockchain"
-apig-market = "cli:market"
-apig-status = "cli:status"
+apig = "apig.cli:cli"
+apig-blockchain = "apig.cli:blockchain"
+apig-market = "apig.cli:market"
+apig-status = "apig.cli:status"
 
 [project.urls]
 Homepage = "https://www.solutionsbrewer.com/"

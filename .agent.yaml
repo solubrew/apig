@@ -1,42 +1,14 @@
-# Agent Awareness Configuration
-# This file is used by agents to understand the project structure and capabilities
-
-project:
-  name: apig
-  description: API Gateway for blockchain and market data
-  version: "0.0.1"
-
-agent:
-  name: orin
-  workspace: /home/solubrew/.orin/workspace/projects/apig
-
+# Agent Awareness
+name: apig
+description: API Gateway for blockchain and market data
+version: "0.0.1"
 capabilities:
   - Blockchain API interactions
   - Market data API access
   - CLI interface
-  - Enhanced API features
-
-structure:
-  packages:
-    - apig
-    - cmds
-  entry_points:
-    - cli.py
-    - apig/__main__.py
-
 dependencies:
-  internal:
-    - condor
-  external:
-    - click
-    - requests
-    - pandas
-
+  - condor
 commands:
   - blockchain
   - market
   - status
-
-metadata:
-  license: MIT
-  python: ">=3.6"

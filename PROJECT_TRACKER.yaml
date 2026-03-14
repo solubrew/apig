@@ -3,6 +3,7 @@ analysis:
   counts:
     class_counts:
       apig/__init__.py: 0
+      apig/__main__.py: 0
       apig/apig.py: 1
       apig/apig_enhanced.py: 3
       apig/pigspawn.py: 1
@@ -17,6 +18,7 @@ analysis:
     directories: 14
     file_sizes:
       apig/__init__.py: 15
+      apig/__main__.py: 149
       apig/apig.py: 15601
       apig/apig_enhanced.py: 23507
       apig/pigspawn.py: 1823
@@ -33,12 +35,13 @@ analysis:
       .TAG: 1
       .iml: 1
       .md: 5
-      .py: 12
+      .py: 13
       .toml: 1
       .xml: 5
       .yaml: 6
     function_counts:
       apig/__init__.py: 0
+      apig/__main__.py: 0
       apig/apig.py: 0
       apig/apig_enhanced.py: 0
       apig/pigspawn.py: 0
@@ -52,6 +55,7 @@ analysis:
       zz-tomb_/claycast.py: 0
     import_counts:
       apig/__init__.py: 0
+      apig/__main__.py: 1
       apig/apig.py: 10
       apig/apig_enhanced.py: 13
       apig/pigspawn.py: 6
@@ -65,6 +69,7 @@ analysis:
       zz-tomb_/claycast.py: 10
     word_counts:
       apig/__init__.py: 3
+      apig/__main__.py: 22
       apig/apig.py: 1427
       apig/apig_enhanced.py: 2023
       apig/pigspawn.py: 118
@@ -145,6 +150,9 @@ dimensions:
       - file: apig/apig_enhanced.py
         module: condor
         project: condor
+      - file: apig/__main__.py
+        module: apig.cli
+        project: apig
       - file: cmds/runMarketAPI.py
         module: condor
         project: condor
@@ -154,14 +162,14 @@ dimensions:
       - file: zz-tomb_/claycast.py
         module: condor
         project: condor
-      internal_imports: 7
+      internal_imports: 8
       internal_projects_used:
-      - condor
       - apig
-      leverage_score: 14.0
+      - condor
+      leverage_score: 15.69
       score: 100
       status: pass
-      total_imports: 50
+      total_imports: 51
     score: 100
     status: pass
   documentation:
