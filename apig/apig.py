@@ -221,7 +221,7 @@ class APIg:
 
     def request_graphql(self, query: str, variables: dict = None) -> dict:
         """
-            Send a GraphQL request to the Polymarket API.
+            Send a GraphQL request to the API.
 
             :param query: The GraphQL query string.
             :param variables: Optional variables for the query.

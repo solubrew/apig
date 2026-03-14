@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CLI for apig - API Gateway for blockchain and market data."""
+"""CLI for apig - Generic API Gateway framework."""
 import logging
 import sys
 
@@ -16,7 +16,7 @@ logger = logging.getLogger(__name__)
 @click.option("--verbose", "-v", is_flag=True, help="Verbose output")
 @click.pass_context
 def cli(ctx, verbose):
-    """Apig - API Gateway for blockchain and market data."""
+    """Apig - Generic API Gateway framework."""
     ctx.ensure_object(dict)
     ctx.obj["verbose"] = verbose
     if verbose:
@@ -24,35 +24,36 @@ def cli(ctx, verbose):
 
 
 @cli.command()
-@click.option("--endpoint", "-e", default=None, help="Blockchain API endpoint")
+@click.option("--service", "-s", default="generic", help="Service name to query")
+@click.option("--endpoint", "-e", default=None, help="API endpoint")
 @click.option("--timeout", "-t", default=30, help="Request timeout")
 @click.pass_context
-def blockchain(ctx, endpoint, timeout):
-    """Run blockchain API."""
-    logger.info("Starting blockchain API (endpoint: %s, timeout: %s)", endpoint, timeout)
+def query(ctx, service, endpoint, timeout):
+    """Query an API endpoint."""
+    logger.info("Starting API query (service: %s, endpoint: %s, timeout: %s)", service, endpoint, timeout)
     try:
         from apig.apig import APIg  # noqa: E402
-        result = APIg.run_blockchain_api(endpoint=endpoint, timeout=timeout)
-        click.echo(f"Blockchain API result: {result}")
+        apig_obj = APIg(service=service)
+        click.echo(f"API query initiated for service: {service}")
     except Exception as e:  # noqa: BLE001
-        logger.error("Blockchain API error: %s", e)
+        logger.error("API query error: %s", e)
         click.echo(f"Error: {e}", err=True)
         sys.exit(1)
 
 
 @cli.command()
-@click.option("--endpoint", "-e", default=None, help="Market API endpoint")
-@click.option("--timeout", "-t", default=30, help="Request timeout")
-@click.pass_context
-def market(ctx, endpoint, timeout):
-    """Run market API."""
-    logger.info("Starting market API (endpoint: %s, timeout: %s)", endpoint, timeout)
+@click.option("--service", "-s", default="generic", help="Service name")
+def list_endpoints(service):
+    """List available endpoints for a service."""
+    logger.info("Listing endpoints for service: %s", service)
     try:
-        from apig.apig import APIg  # noqa: E402
-        result = APIg.run_market_api(endpoint=endpoint, timeout=timeout)
-        click.echo(f"Market API result: {result}")
-    except Exception as e:  # noqa: BLE001
-        logger.error("Market API error: %s", e)
+        from apig.apig import APIg
+        apig_obj = APIg(service=service)
+        endpoints = apig_obj.get_end_points_list()
+        for ep in endpoints:
+            click.echo(ep)
+    except Exception as e:
+        logger.error("Error listing endpoints: %s", e)
         click.echo(f"Error: {e}", err=True)
         sys.exit(1)
 

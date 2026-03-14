@@ -6,12 +6,8 @@ project:
   stage: development
 
 api:
-  blockchain:
-    endpoint: https://api.blockchain.com
-    timeout: 30
-  market:
-    endpoint: https://api.market.com
-    timeout: 30
+  base_endpoint: https://api.example.com
+  timeout: 30
 
 logging:
   level: INFO
@@ -20,3 +16,4 @@ logging:
 features:
   enhanced_mode: true
   pigspawn_enabled: true
+  async_support: true

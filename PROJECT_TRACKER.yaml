@@ -20,20 +20,20 @@ analysis:
     file_sizes:
       apig/__init__.py: 271
       apig/__main__.py: 149
-      apig/apig.py: 15601
-      apig/apig_enhanced.py: 23507
-      apig/cli.py: 2121
-      apig/pigspawn.py: 1823
-      cli.py: 2121
-      cmds/runBlockchainAPI.py: 1259
-      cmds/runMarketAPI.py: 1996
-      test/apig/apigTEST.py: 4967
-      tests/__init__.py: 16
+      apig/apig.py: 15550
+      apig/apig_enhanced.py: 23485
+      apig/cli.py: 1545
+      apig/pigspawn.py: 1792
+      cli.py: 2093
+      cmds/runBlockchainAPI.py: 1233
+      cmds/runMarketAPI.py: 1959
+      test/apig/apigTEST.py: 4946
+      tests/__init__.py: 27
       tests/conftest.py: 385
       tests/test_cli.py: 1052
       zz-tomb_/claycast.py: 14639
     files_by_type:
-      (no extension): 6
+      (no extension): 7
       .TAG: 1
       .iml: 1
       .md: 5
@@ -46,7 +46,7 @@ analysis:
       apig/__main__.py: 0
       apig/apig.py: 0
       apig/apig_enhanced.py: 0
-      apig/cli.py: 4
+      apig/cli.py: 3
       apig/pigspawn.py: 0
       cli.py: 4
       cmds/runBlockchainAPI.py: 1
@@ -59,14 +59,14 @@ analysis:
     import_counts:
       apig/__init__.py: 4
       apig/__main__.py: 1
-      apig/apig.py: 10
-      apig/apig_enhanced.py: 13
-      apig/cli.py: 4
-      apig/pigspawn.py: 6
-      cli.py: 4
-      cmds/runBlockchainAPI.py: 6
+      apig/apig.py: 9
+      apig/apig_enhanced.py: 12
+      apig/cli.py: 3
+      apig/pigspawn.py: 5
+      cli.py: 3
+      cmds/runBlockchainAPI.py: 5
       cmds/runMarketAPI.py: 6
-      test/apig/apigTEST.py: 10
+      test/apig/apigTEST.py: 9
       tests/__init__.py: 0
       tests/conftest.py: 1
       tests/test_cli.py: 3
@@ -74,15 +74,15 @@ analysis:
     word_counts:
       apig/__init__.py: 37
       apig/__main__.py: 22
-      apig/apig.py: 1427
-      apig/apig_enhanced.py: 2023
-      apig/cli.py: 198
-      apig/pigspawn.py: 118
-      cli.py: 198
-      cmds/runBlockchainAPI.py: 113
-      cmds/runMarketAPI.py: 178
-      test/apig/apigTEST.py: 446
-      tests/__init__.py: 3
+      apig/apig.py: 1420
+      apig/apig_enhanced.py: 2019
+      apig/cli.py: 145
+      apig/pigspawn.py: 113
+      cli.py: 194
+      cmds/runBlockchainAPI.py: 109
+      cmds/runMarketAPI.py: 172
+      test/apig/apigTEST.py: 442
+      tests/__init__.py: 4
       tests/conftest.py: 33
       tests/test_cli.py: 117
       zz-tomb_/claycast.py: 1355
@@ -114,15 +114,15 @@ dimensions:
   cli_documentation:
     details:
       exists: true
-      score: 100
+      score: 66
       sections_found:
       - Usage
-      - Arguments
       - Examples
-      sections_missing: []
-      status: pass
-    score: 100
-    status: pass
+      sections_missing:
+      - Arguments
+      status: partial
+    score: 66
+    status: partial
   code_quality_pylint:
     details:
       issues: []
@@ -139,8 +139,8 @@ dimensions:
     status: pass
   dependency_strategy:
     details:
-      external_imports: 44
-      info: 'Hint: 66 GitVein projects available but not used: PyQt5Pandas, asolutionfor,
+      external_imports: 41
+      info: 'Hint: 65 GitVein projects available but not used: PyQt5Pandas, asolutionfor,
         axn, basicbot, bisync...'
       internal_import_details:
       - file: test/apig/apigTEST.py
@@ -165,19 +165,20 @@ dimensions:
         module: condor
         project: condor
       - file: cmds/runBlockchainAPI.py
-        module: condor
-        project: condor
+        module: ogma.logma
+        project: ogma
       - file: zz-tomb_/claycast.py
         module: condor
         project: condor
       internal_imports: 9
       internal_projects_used:
-      - apig
+      - ogma
       - condor
-      leverage_score: 16.98
+      - apig
+      leverage_score: 18.0
       score: 100
       status: pass
-      total_imports: 53
+      total_imports: 50
     score: 100
     status: pass
   documentation:
@@ -204,7 +205,7 @@ dimensions:
       bare_excepts: 0
       generic_excepts: 0
       issues: []
-      proper_try_except: 23
+      proper_try_except: 22
       score: 100
       status: pass
     score: 100
@@ -384,14 +385,14 @@ dimensions:
   type_annotations:
     details:
       annotated_functions: 21
-      annotation_percentage: 24.7
+      annotation_percentage: 25.0
       issues:
       - fix: Add type hints to function signatures and return types
-        rule: 'Type annotation coverage: 24.7%'
+        rule: 'Type annotation coverage: 25.0%'
         severity: medium
       score: 40
       status: partial
-      total_functions: 85
+      total_functions: 84
     score: 40
     status: partial
   type_check_pyright:
@@ -401,10 +402,10 @@ dimensions:
       status: pass
     score: 100
     status: pass
-overall_score: 82.95
+overall_score: 79.86
 project: apig
 summary:
   failing: 2
   gitvein_projects_available: 68
-  passing: 20
+  passing: 19
   total_dimensions: 26
