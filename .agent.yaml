@@ -1,0 +1,27 @@
+# Agent Awareness Configuration
+
+project: apig
+agent: orin
+
+description: |
+  APIG (Advanced Python Interface Gateway) - A Python wrapper for blockchain and market APIs.
+  
+  This project provides interfaces for:
+  - Blockchain API interactions
+  - Market data API access
+  - Enhanced API features via apig_enhanced
+
+capabilities:
+  - Blockchain API
+  - Market API
+  - CLI interface
+  - Enhanced features
+
+dependencies:
+  - condor
+  - apig
+
+workspace:
+  root: /home/solubrew/.orin/workspace/projects/apig
+  tests: tests
+  docs: docs

@@ -36,7 +36,6 @@ pxcfg = join(abspath(here), '_data_', 'runMarketAPI.yaml')  # ||use default conf
 
 def runner(args):
 	""""""
-	print(f'ARGS {args}')
 	logma.info(f"Args {args}")
 	if args[1] == 'coingecko':
 		spage = 1

@@ -1,0 +1,390 @@
+agent: orin
+analysis:
+  counts:
+    class_counts:
+      apig/apig.py: 1
+      apig/apig_enhanced.py: 3
+      apig/pigspawn.py: 1
+      cli.py: 0
+      cmds/runBlockchainAPI.py: 0
+      cmds/runMarketAPI.py: 0
+      test/apig/apigTEST.py: 1
+      tests/__init__.py: 0
+      tests/conftest.py: 0
+      tests/test_cli.py: 0
+      zz-tomb_/claycast.py: 1
+    directories: 11
+    file_sizes:
+      apig/apig.py: 15601
+      apig/apig_enhanced.py: 23507
+      apig/pigspawn.py: 1823
+      cli.py: 1879
+      cmds/runBlockchainAPI.py: 999
+      cmds/runMarketAPI.py: 2008
+      test/apig/apigTEST.py: 4967
+      tests/__init__.py: 16
+      tests/conftest.py: 385
+      tests/test_cli.py: 1052
+      zz-tomb_/claycast.py: 14639
+    files_by_type:
+      .iml: 1
+      .md: 5
+      .py: 11
+      .toml: 1
+      .xml: 5
+      .yaml: 6
+    function_counts:
+      apig/apig.py: 0
+      apig/apig_enhanced.py: 0
+      apig/pigspawn.py: 0
+      cli.py: 4
+      cmds/runBlockchainAPI.py: 1
+      cmds/runMarketAPI.py: 1
+      test/apig/apigTEST.py: 2
+      tests/__init__.py: 0
+      tests/conftest.py: 1
+      tests/test_cli.py: 5
+      zz-tomb_/claycast.py: 0
+    import_counts:
+      apig/apig.py: 10
+      apig/apig_enhanced.py: 13
+      apig/pigspawn.py: 6
+      cli.py: 3
+      cmds/runBlockchainAPI.py: 5
+      cmds/runMarketAPI.py: 7
+      test/apig/apigTEST.py: 10
+      tests/__init__.py: 0
+      tests/conftest.py: 1
+      tests/test_cli.py: 3
+      zz-tomb_/claycast.py: 10
+    word_counts:
+      apig/apig.py: 1427
+      apig/apig_enhanced.py: 2023
+      apig/pigspawn.py: 118
+      cli.py: 166
+      cmds/runBlockchainAPI.py: 90
+      cmds/runMarketAPI.py: 176
+      test/apig/apigTEST.py: 446
+      tests/__init__.py: 3
+      tests/conftest.py: 33
+      tests/test_cli.py: 117
+      zz-tomb_/claycast.py: 1355
+audit_date: '1773465243.306285'
+dimensions:
+  agent_awareness:
+    details:
+      score: 0
+      status: fail
+    score: 0
+    status: fail
+  changelog_tracking:
+    details:
+      found:
+      - CHANGES.md
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  ci_cd_config:
+    details:
+      ci_cd_found:
+      - GitHub Actions
+      issues: []
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  cli_documentation:
+    details:
+      exists: true
+      score: 100
+      sections_found:
+      - Usage
+      - Arguments
+      - Examples
+      sections_missing: []
+      status: pass
+    score: 100
+    status: pass
+  code_quality_pylint:
+    details:
+      issues:
+      - fix: Fix pylint errors
+        rule: 'Pylint errors: 21'
+        severity: critical
+      score: 0
+      status: fail
+    score: 0
+    status: fail
+  configuration:
+    details:
+      config_file: config.yaml
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  dependency_strategy:
+    details:
+      external_imports: 42
+      info: 'Hint: 66 GitVein projects available but not used: PyQt5Pandas, asolutionfor,
+        axn, basicbot, bisync...'
+      internal_import_details:
+      - file: test/apig/apigTEST.py
+        module: apig
+        project: apig
+      - file: apig/pigspawn.py
+        module: condor
+        project: condor
+      - file: apig/apig.py
+        module: condor
+        project: condor
+      - file: apig/apig_enhanced.py
+        module: condor
+        project: condor
+      - file: cmds/runMarketAPI.py
+        module: apig.apig
+        project: apig
+      - file: cmds/runBlockchainAPI.py
+        module: apig.apig
+        project: apig
+      - file: zz-tomb_/claycast.py
+        module: condor
+        project: condor
+      internal_imports: 7
+      internal_projects_used:
+      - condor
+      - apig
+      leverage_score: 14.29
+      score: 100
+      status: pass
+      total_imports: 49
+    score: 100
+    status: pass
+  documentation:
+    details:
+      missing: []
+      present:
+      - README.md
+      - CHANGES.md
+      - STATE.md
+      - CONTRIBUTING.md
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  duplicate_files:
+    details:
+      duplicate_count: 0
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  error_handling:
+    details:
+      bare_excepts: 0
+      generic_excepts: 0
+      issues: []
+      proper_try_except: 21
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  file_sizes:
+    details:
+      large_file_count: 0
+      score: 75
+      small_file_count: 1
+      status: partial
+    score: 75
+    status: partial
+  git_workflow:
+    details:
+      branch: orin-ws
+      has_commits: true
+      is_git_repo: true
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  import_organization:
+    details:
+      has_isort_config: true
+      issues: []
+      potential_misordered: 0
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  kiss_dry:
+    details:
+      duplicate_warnings: 0
+      magic_numbers_found: 0
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  license_dependencies:
+    details:
+      issues:
+      - fix: Replace with MIT-licensed alternatives
+        packages:
+        - Babel (BSD License)
+        - Flask (BSD-3-Clause)
+        - ImageIO (BSD-2-Clause)
+        - Jinja2 (BSD License)
+        - Jinja2 (BSD License)
+        rule: 'Non-MIT licenses: 303/573'
+        severity: high
+      - fix: Verify license manually or remove dependency
+        packages:
+        - PyAudio
+        - apturl
+        - command-not-found
+        - cupshelpers
+        - distro-info
+        rule: 'Unknown licenses: 15/573'
+        severity: high
+      mit_percentage: 44.5
+      score: 25
+      status: partial
+      tools_available:
+      - pip-licenses
+      tools_checked:
+      - fossa
+      - safety
+      - pip-licenses
+      - dependency-check
+    score: 25
+    status: partial
+  licenses:
+    details:
+      issues:
+      - Missing LICENSE file
+      score: 75
+      status: partial
+    score: 75
+    status: partial
+  logging:
+    details:
+      print_files:
+      - cmds/runMarketAPI.py
+      print_statements: 1
+      score: 75
+      status: partial
+      uses_logging: true
+      uses_logma: false
+    score: 75
+    status: partial
+  module_cli_coverage:
+    details:
+      covered_modules: 0
+      score: 0
+      status: fail
+      total_modules: 3
+      uncovered_modules: 3
+    score: 0
+    status: fail
+  readme_quality:
+    details:
+      issues: []
+      score: 100
+      sections_found:
+      - installation
+      - usage
+      - features
+      sections_required:
+      - installation
+      - usage
+      - features
+      status: pass
+      word_count: 623
+    score: 100
+    status: pass
+  security_bandit:
+    details:
+      details:
+        files_scanned: 0
+        high: 0
+        low: 0
+        medium: 0
+        total: 0
+      issues: []
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+  security_ruff:
+    details:
+      issues: []
+      score: 75
+      status: partial
+    score: 75
+    status: partial
+  structure:
+    details:
+      missing_dirs:
+      - docs
+      missing_files: []
+      present_dirs:
+      - test
+      - apig
+      - cmds
+      - tests
+      - zz-tomb_
+      present_files:
+      - cli.py
+      - CLI.md
+      - pyproject.toml
+      - STATE.md
+      - CONTRIBUTING.md
+      - config.yaml
+      - README.md
+      - CHANGES.md
+      - PROJECT_TRACKER.yaml
+      score: 85
+      status: pass
+    score: 85
+    status: pass
+  testing:
+    details:
+      score: 50
+      status: pass
+      test_dir: tests
+      test_file_count: 1
+    score: 50
+    status: pass
+  todo_tracking:
+    details:
+      issues: []
+      score: 100
+      status: pass
+      todo_count: 0
+    score: 100
+    status: pass
+  type_annotations:
+    details:
+      annotated_functions: 19
+      annotation_percentage: 23.5
+      issues:
+      - fix: Add type hints to function signatures and return types
+        rule: 'Type annotation coverage: 23.5%'
+        severity: medium
+      score: 40
+      status: partial
+      total_functions: 81
+    score: 40
+    status: partial
+  type_check_pyright:
+    details:
+      issues: []
+      score: 100
+      status: pass
+    score: 100
+    status: pass
+overall_score: 77.05
+project: apig
+summary:
+  failing: 3
+  gitvein_projects_available: 68
+  passing: 17
+  total_dimensions: 26

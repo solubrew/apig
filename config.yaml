@@ -1,0 +1,22 @@
+# Apig Configuration
+
+project:
+  name: apig
+  version: 0.1.0
+  stage: development
+
+api:
+  blockchain:
+    endpoint: https://api.blockchain.com
+    timeout: 30
+  market:
+    endpoint: https://api.market.com
+    timeout: 30
+
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+features:
+  enhanced_mode: true
+  pigspawn_enabled: true
