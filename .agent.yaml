@@ -1,14 +1,13 @@
 agent:
   name: apig
-  description: API Gateway for blockchain and market data
+  description: Generic API Gateway framework for external service integration
   version: 0.0.1
   capabilities:
-    - Blockchain API interactions
-    - Market data API access
+    - Generic API request handling
+    - Configurable endpoint building
     - CLI interface
   dependencies:
     - condor
   commands:
-    - blockchain
-    - market
+    - query
     - status
