@@ -16,9 +16,9 @@ from os.path import dirname, join
 # ======================================3rd Party Library Modules=====================================================||
 
 # ======================================Solutions Brewer Library Modules==============================================||
-from condor import condor
+from kahndor import kahndor
 from sentinel.sentinel import Sentinel
-from ogma.logma import Logma
+from kahndor.logma import Logma
 from apig.apig import APIg
 
 # ====================================================================================================================||
@@ -33,7 +33,7 @@ class SpawnAPIgs(Sentinel):
     """Generate APIg instances for each service"""
     def __init__(self, cfg=None):
         """"""
-        self.config = condor.Instruct(pxcfg).select('SpawnPigs')
+        self.config = kahndor.Instruct(pxcfg).select('SpawnPigs')
         self.services = {}
 
     def start_services(self, services):

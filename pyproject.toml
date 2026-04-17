@@ -31,7 +31,7 @@ dependencies = [
     "pandas>=2.0",
     "pyyaml>=6.0",
     "logma>=0.1",
-    "condor>=0.1",
+    "kahndor>=0.1",
 ]
 
 [project.scripts]

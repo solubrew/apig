@@ -147,14 +147,14 @@ dimensions:
         module: apig
         project: apig
       - file: apig/pigspawn.py
-        module: condor
-        project: condor
+        module: kahndor
+        project: kahndor
       - file: apig/apig.py
-        module: condor
-        project: condor
+        module: kahndor
+        project: kahndor
       - file: apig/apig_enhanced.py
-        module: condor
-        project: condor
+        module: kahndor
+        project: kahndor
       - file: apig/__main__.py
         module: apig.cli
         project: apig
@@ -162,18 +162,18 @@ dimensions:
         module: apig.apig
         project: apig
       - file: cmds/runMarketAPI.py
-        module: condor
-        project: condor
+        module: kahndor
+        project: kahndor
       - file: cmds/runBlockchainAPI.py
-        module: ogma.logma
+        module: kahndor.logma
         project: ogma
       - file: zz-tomb_/claycast.py
-        module: condor
-        project: condor
+        module: kahndor
+        project: kahndor
       internal_imports: 9
       internal_projects_used:
       - ogma
-      - condor
+      - kahndor
       - apig
       leverage_score: 18.0
       score: 100

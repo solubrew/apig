@@ -160,7 +160,7 @@ source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
     { name = "click" },
-    { name = "condor" },
+    { name = "kahndor" },
     { name = "logma" },
     { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "pandas", version = "3.0.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
@@ -182,7 +182,7 @@ requires-dist = [
     { name = "aiohttp", specifier = ">=3.8" },
     { name = "black", marker = "extra == 'dev'", specifier = ">=23.0" },
     { name = "click", specifier = ">=8.0" },
-    { name = "condor", specifier = ">=0.1" },
+    { name = "kahndor", specifier = ">=0.1" },
     { name = "logma", specifier = ">=0.1" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.0" },
     { name = "pandas", specifier = ">=2.0" },
@@ -442,7 +442,7 @@ wheels = [
 ]
 
 [[package]]
-name = "condor"
+name = "kahndor"
 version = "0.3.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
@@ -453,9 +453,9 @@ dependencies = [
     { name = "scipy", version = "1.15.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d8/ea/ad6306f3377b90bda6900b1944f2abf9df840fbeb95a5940f05e6110e5b1/condor-0.3.2.tar.gz", hash = "sha256:b614c184b7fbe0d2a00e2a57c9031b32e58ddb661e228ab03d090c0fe5dd0351", size = 1189580, upload-time = "2025-09-15T15:17:17.155Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/ea/ad6306f3377b90bda6900b1944f2abf9df840fbeb95a5940f05e6110e5b1/kahndor-0.3.2.tar.gz", hash = "sha256:b614c184b7fbe0d2a00e2a57c9031b32e58ddb661e228ab03d090c0fe5dd0351", size = 1189580, upload-time = "2025-09-15T15:17:17.155Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/f4/afc930507bcba535df52400231e3e3fae4e28e1c6581f3edd750f49dcc36/condor-0.3.2-py3-none-any.whl", hash = "sha256:25904ac835270e79892e146a9cdc5540e40b0be69ceb6e9649493e71bb3e5236", size = 95772, upload-time = "2025-09-15T15:17:15.266Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/f4/afc930507bcba535df52400231e3e3fae4e28e1c6581f3edd750f49dcc36/kahndor-0.3.2-py3-none-any.whl", hash = "sha256:25904ac835270e79892e146a9cdc5540e40b0be69ceb6e9649493e71bb3e5236", size = 95772, upload-time = "2025-09-15T15:17:15.266Z" },
 ]
 
 [[package]]

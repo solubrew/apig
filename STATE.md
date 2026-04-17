@@ -11,7 +11,7 @@
 - Type checking: Passing (pyright)
 
 ## Dependencies
-- Internal: condor, ogma
+- Internal: kahndor, ogma
 - External: click, requests, aiohttp, pandas, pyyaml, logma
 - License compliance: Partial (44.6% MIT)
 

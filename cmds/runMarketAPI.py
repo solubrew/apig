@@ -19,8 +19,8 @@ from sys import argv
 from typing import List, Optional
 
 # ===============================================================================||
-from condor import condor
-from ogma.logma import Logma
+from kahndor import kahndor
+from kahndor.logma import Logma
 
 from apig.apig import APIg
 
@@ -44,7 +44,7 @@ def runner(args: Optional[List[str]] = None) -> None:
     provider = args[1]
 
     if provider == 'coingecko':
-        config = condor.instruct(pxcfg).select('coingecko')
+        config = kahndor.instruct(pxcfg).select('coingecko')
         apig_obj = APIg('Coingecko', config)
         logma.info("APIg %s", apig_obj)
         links = ['exchanges', '?per_page={step}', '&page={page}']
@@ -52,7 +52,7 @@ def runner(args: Optional[List[str]] = None) -> None:
         logma.info("Built endpoint with links: %s", links)
 
     elif provider == 'coinmarketcap':
-        config = condor.instruct(pxcfg).select('coinmarketcap')
+        config = kahndor.instruct(pxcfg).select('coinmarketcap')
         apig_obj = APIg('CoinMarketCap', config)
         logma.info("APIg %s", apig_obj)
 

@@ -27,8 +27,8 @@ from requests import Session
 from pandas import DataFrame
 
 # ======================================Solutions Brewer Library Modules==============================================||
-from condor import condor
-from ogma.logma import Logma
+from kahndor import kahndor
+from kahndor.logma import Logma
 
 # ====================================================================================================================||
 here = join(dirname(__file__), '')
@@ -65,7 +65,7 @@ class APIg:
             raise ValueError("Service parameter is required")
 
         self.service = service
-        self.config = condor.Instruct(pxcfg).override(cfg or {})
+        self.config = kahndor.Instruct(pxcfg).override(cfg or {})
 
         # Secure API key handling
         self._apikey = None
@@ -176,7 +176,7 @@ class APIg:
 
             # Load parameters safely
             api_params = api_config.get("parameters", {})
-            self.parameters = condor.Instruct(api_params).load()
+            self.parameters = kahndor.Instruct(api_params).load()
 
         except Exception as e:
             logma.error(f"Error building endpoint: {e}")
@@ -233,7 +233,7 @@ class APIg:
             self.build_end_point()
 
         if self.parameters is None:
-            self.parameters = condor.Instruct({})
+            self.parameters = kahndor.Instruct({})
 
         # Use more reasonable default page size
         default_cfg = {"psize": self.DEFAULT_PAGE_SIZE}
@@ -366,7 +366,7 @@ class APIg:
         :return: Generator yielding page data
         """
         if self.parameters is None:
-            self.parameters = condor.Instruct({})
+            self.parameters = kahndor.Instruct({})
 
         final_params = self.parameters.override(params or {}).dikt
         page = spage

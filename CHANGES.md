@@ -12,5 +12,5 @@ All notable changes to this project will be documented in this file.
 - pigspawn.py - Process spawning utilities
 
 ### Dependencies
-- condor (internal GitVein project)
+- kahndor (internal GitVein project)
 - External: Flask, Babel, ImageIO, Jinja2

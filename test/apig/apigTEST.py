@@ -27,8 +27,8 @@ crow.crowLoad('APIg', 'DELTA')
 
 # ===============================================================================||
 from apig import apig
-from condor import condor
-from ogma.logma import Logma
+from kahndor import kahndor
+from kahndor.logma import Logma
 
 # ===============================================================================||
 here = join(dirname(__file__), '')  # ||
@@ -47,7 +47,7 @@ class Test_APIg(unittest.TestCase):
 		:return:
 		"""
 		service = 'Test'
-		config = condor.instruct(pxcfg).override(None)
+		config = kahndor.instruct(pxcfg).override(None)
 		cls.service = service
 		cls.test_APIg = apig.APIg(service, config)
 		cls.config = config

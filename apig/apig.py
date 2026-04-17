@@ -24,8 +24,8 @@ from requests import Session
 from pandas import DataFrame
 
 # ======================================Solutions Brewer Library Modules==============================================||
-from condor import condor
-from ogma.logma import Logma
+from kahndor import kahndor
+from kahndor.logma import Logma
 
 # ====================================================================================================================||
 here = join(dirname(__file__), '')  # ||
@@ -39,7 +39,7 @@ class APIg:
     """APIg """
     def __init__(self, service, cfg=None, apikey=None):
         """ """
-        self.config = condor.Instruct(pxcfg).override(cfg)
+        self.config = kahndor.Instruct(pxcfg).override(cfg)
         self.apikey = None
         if apikey is not None:
             self.set_api_key(apikey)
@@ -102,7 +102,7 @@ class APIg:
         self.end_point = end_point
         if end_point[len(end_point) - 1] != "/":
             self.end_point = f"{end_point}/"
-        self.parameters = condor.Instruct(self.config.dikt["api"]["parameters"]).load()
+        self.parameters = kahndor.Instruct(self.config.dikt["api"]["parameters"]).load()
         return self
 
 
